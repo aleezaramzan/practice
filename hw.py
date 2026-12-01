@@ -2,6 +2,7 @@
 name=input("Enter your name:")
 area=input("enter your area")
 hours=int(input("enter your required hours:"))
+
 phone_no=input("enter your phone no:")
 name=name.strip()
 area=area.strip()
